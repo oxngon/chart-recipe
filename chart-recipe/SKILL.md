@@ -1,6 +1,7 @@
 ---
 name: chart-recipe
 description: Turn a cooking recipe into a printable grid or table recipe.
+license: MIT
 ---
 
 # Chart Recipe
