@@ -1,6 +1,6 @@
 ---
 name: chart-recipe
-description: Turn a cooking recipe into a printable grid or table recipe.
+description: Turn a cooking recipe into a printable left-to-right chart, with ingredients on the left and cooking steps merging where ingredients combine. Use when asked to format, chart, lay out, or print a recipe.
 license: MIT
 ---
 
